@@ -1,5 +1,4 @@
 # Projects
-My Small Projects
 
 shen001.vercel.app
 
